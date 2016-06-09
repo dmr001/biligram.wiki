@@ -1,0 +1,1 @@
+I'm Daniel Rosenberg, a family physician in Portland, Oregon. I deliver babies at Providence Portland Medical Center, and work to make our electronic medical record systems as usable for clinicians as possible. In my copious spare time, I develop a little clinical software here and there.
